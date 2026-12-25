@@ -1,0 +1,8 @@
+[
+  { "id": "c_imp", "type": "Creature", "cost": 1, "atk": 2, "hp": 2, "landscape": "Cornfields", "floopId": "", "keywords": [] },
+  { "id": "c_runner", "type": "Creature", "cost": 1, "atk": 1, "hp": 1, "landscape": "BluePlains", "floopId": "", "keywords": ["Swift"] },
+  { "id": "c_bat", "type": "Creature", "cost": 2, "atk": 3, "hp": 1, "landscape": "UselessSwamp", "floopId": "floopStrike", "keywords": ["Thorns"] },
+  { "id": "c_golem", "type": "Creature", "cost": 2, "atk": 2, "hp": 3, "landscape": "SandyLands", "floopId": "", "keywords": ["Guard"] },
+  { "id": "c_frog", "type": "Creature", "cost": 1, "atk": 1, "hp": 2, "landscape": "BluePlains", "floopId": "", "keywords": [] },
+  { "id": "c_slime", "type": "Creature", "cost": 2, "atk": 1, "hp": 4, "landscape": "Cornfields", "floopId": "", "keywords": [] }
+]

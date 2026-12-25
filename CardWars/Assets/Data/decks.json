@@ -1,0 +1,4 @@
+{
+  "player": ["c_imp", "c_runner", "c_frog", "c_bat", "c_slime"],
+  "ai": ["c_golem", "c_bat", "c_runner", "c_imp", "c_frog"]
+}

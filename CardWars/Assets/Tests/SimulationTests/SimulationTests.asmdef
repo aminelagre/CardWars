@@ -1,0 +1,6 @@
+{
+  "name": "SimulationTests",
+  "references": ["CardWarsSimulation"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "includePlatforms": ["Editor"]
+}
