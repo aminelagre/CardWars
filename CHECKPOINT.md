@@ -1,13 +1,13 @@
 # Checkpoint — Card Wars MVP
-- **Updated:** 2026-12-25 20:09 (Local)
+- **Updated:** 2026-12-25 22:29 (Local)
 - **Phase:** Unity Scene
-- **Backup Dir:** `_backups/20261225-2009/`
+- **Backup Dir:** `_backups/20261225-2229/`
 
 ## Current State
 - **Working & Verified:**
   - Full match (Player 0 vs Local AI) runs to completion deterministically via `MatchSim.PlayTurn`; `FullMatch_RunsToCompletion` and `FullMatch_IsDeterministic` pass.
-  - Automated EditMode tests: 12/12 Passed (`unity command "test run" --mode editmode --project-path /d/Unity/CardWarsMVP/CardWarsMVP/CardWars`).
-  - Unity script compile clean (`recompile_status`: `completed`, `failed:false`, `errors:[]`).
+  - Automated EditMode tests: 12/12 Passed (re-confirmed this session via `unity command "test run" --mode editmode --project-path /d/Unity/CardWarsMVP/CardWarsMVP/CardWars`).
+  - Unity script compile clean (`recompile_status`: `failed:false`, `errors:[]` — status `idle`).
   - Data-driven cards/decks load from `Assets/Data/cards.json` + `Assets/Data/decks.json`; deck ScriptableObjects `CardWarsPlayerDeck` / `CardWarsAiDeck` created with `cardIds` set.
   - Scene `Assets/Scenes/CardWars.unity` (Board plane, Lane_0..3, HUD, MainCamera) added to Build Settings.
   - Scene wiring: `CardWars/Assets/Scripts/Scene/CardWarsManager.cs` (+ `.meta`) attached to the HUD GameObject; runtime Canvas `CardWarsCanvas` with child `HUDText`.
@@ -18,8 +18,8 @@
 
 ## Local Environment Facts
 - **Project Path:** `D:\Unity\CardWarsMVP\CardWarsMVP` (task root); Unity project at `D:\Unity\CardWarsMVP\CardWarsMVP\CardWars`
-- **Unity Version & CLI Check:** 6000.3.22f1; `unity status` → instance ready, project `D:\Unity\CardWarsMVP\CardWarsMVP\CardWars`, version 6000.3.22f1; last editmode test run → 12/12 Passed; last `recompile_status` → completed, failed:false, errors:[]
-- **Blender Version & Export Path:** 5.3 at `C:\Program Files\Blender Foundation\Blender 5.3`; no export performed (optional per MVP)
+- **Unity Version & CLI Check:** 6000.3.22f1; `unity status` → instance ready, project `D:\Unity\CardWarsMVP\CardWarsMVP\CardWars`, version 6000.3.22f1; last editmode test run → 12/12 Passed; last `recompile_status` → failed:false, errors:[]
+- **Blender Version & Export Path:** 5.3.1 at `C:\Program Files\Blender Foundation\Blender 5.3`; no export performed (optional per MVP)
 - **Key Files:** `CardWars/Assets/Scripts/Scene/CardWarsManager.cs`, `CardWars/Assets/Scenes/CardWars.unity`, `CardWars/Assets/Scripts/Simulation/` (simulation core), `CardWars/Assets/Data/cards.json`, `skills/card-wars-rules/SKILL.md`
 
 ## Locked Decisions & Constraints
